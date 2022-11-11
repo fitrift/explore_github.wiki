@@ -21,7 +21,6 @@ sequenceDiagram
         Bibit Core API ->> View Page: display alert "PIN blocked"
     end
 ```
-<details><summary>Requirement</summary>
-1. Data yang ditampilkan diurutkan berdasarkan nama <n>
+<details><summary> :cactus: Requirement </summary>
+1. Data yang ditampilkan diurutkan berdasarkan nama <br>
 2. Data akan disimpan di database MySQL Bibit
-<p>
